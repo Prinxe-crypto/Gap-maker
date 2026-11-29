@@ -1,2 +1,1 @@
 gate_version,asset,kalshi_ticker,poly_slug,direction,window_start,close_time,combined_cost,cost_a,cost_b,logged_at
-v2_kalshi_ask_fix,XRP,KXXRP15M-26NOV290145-45,xrp-updown-15m-1795933800,A,2026-11-29T06:30:00+00:00,2026-11-29T06:45:00Z,0.2678,0.2678,,2026-11-29T06:44:20.869637+00:00
