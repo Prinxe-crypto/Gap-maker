@@ -1,2 +1,1 @@
 gate_version,asset,kalshi_ticker,poly_slug,direction,window_start,close_time,combined_cost,cost_a,cost_b,logged_at
-v2_kalshi_ask_fix,BNB,KXBNB15M-26DEC101345-45,bnb-updown-15m-1796927400,B,2026-12-10T18:30:00+00:00,2026-12-10T18:45:00Z,0.7861,1.6643,0.7861,2026-12-10T18:44:25.812366+00:00
