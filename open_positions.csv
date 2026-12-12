@@ -1,1 +1,2 @@
 gate_version,asset,kalshi_ticker,poly_slug,direction,window_start,close_time,combined_cost,cost_a,cost_b,logged_at
+v2_kalshi_ask_fix,HYPE,KXHYPE15M-26DEC120645-45,hype-updown-15m-1797075000,A,2026-12-12T11:30:00+00:00,2026-12-12T11:45:00Z,0.7245,0.7245,1.6767,2026-12-12T11:44:19.713853+00:00
