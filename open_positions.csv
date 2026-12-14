@@ -1,1 +1,2 @@
 gate_version,asset,kalshi_ticker,poly_slug,direction,window_start,close_time,combined_cost,cost_a,cost_b,logged_at
+v2_kalshi_ask_fix,DOGE,KXDOGE15M-26DEC141900-00,doge-updown-15m-1797291900,B,2026-12-14T23:45:00+00:00,2026-12-15T00:00:00Z,0.6435,1.5246,0.6435,2026-12-14T23:58:22.186425+00:00
