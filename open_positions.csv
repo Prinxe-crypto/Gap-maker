@@ -1,1 +1,2 @@
 gate_version,asset,kalshi_ticker,poly_slug,direction,window_start,close_time,combined_cost,cost_a,cost_b,logged_at
+v2_kalshi_ask_fix,BTC,KXBTC15M-26DEC151100-00,btc-updown-15m-1797349500,A,2026-12-15T15:45:00+00:00,2026-12-15T16:00:00Z,0.5941,0.5941,1.5811,2026-12-15T15:52:21.128243+00:00
