@@ -1,1 +1,2 @@
 gate_version,asset,kalshi_ticker,poly_slug,direction,window_start,close_time,combined_cost,cost_a,cost_b,logged_at
+v2_kalshi_ask_fix,ETH,KXETH15M-26DEC151645-45,eth-updown-15m-1797370200,B,2026-12-15T21:30:00+00:00,2026-12-15T21:45:00Z,0.6765,1.39,0.6765,2026-12-15T21:44:31.584416+00:00
